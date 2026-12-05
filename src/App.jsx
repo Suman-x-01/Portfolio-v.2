@@ -12,12 +12,26 @@ import Certifications from './components/Certifications.jsx';
 import ScrollProgress from './components/ScrollProgress.jsx';
 import Loader from './components/Loader.jsx';
 import About from './components/About.jsx';
+import { Routes, Route } from 'react-router-dom';
+import TransitionProvider from './components/TransitionProvider.jsx';
+import ScrollManager from './components/ScrollManager.jsx';
+import Home from './pages/Home.jsx';
+import ProjectsPage from './pages/ProjectsPage.jsx';
+
+
 export default function App() {
   const { toggle } = useTheme();
-  return (<>
-  <Loader /><ScrollProgress/>
-    <Navbar onTheme={toggle} />
-    <main className="wrap" id="top"><Hero /><About/><Skills /><Projects /><Experience /><Education /><Certifications/><Contact /></main><BackToTop/>
-    <Footer />
-  </>);
+  return (
+    <TransitionProvider>
+      <ScrollManager />
+      <Loader /><ScrollProgress />
+      <Navbar onTheme={toggle} />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/projects" element={<ProjectsPage />} />
+        <Route path="*" element={<Home />} />
+      </Routes>
+      <Footer /><BackToTop />
+    </TransitionProvider>
+  );
 }

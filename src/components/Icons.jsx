@@ -33,3 +33,6 @@ export const LeetCode = () => (
 export const Award = () => <S strokeWidth="1.8"><circle cx="12" cy="9" r="6" /><path d="M8.5 14 7 21l5-3 5 3-1.5-7" /></S>;
 export const ArrowUp = () => <S strokeWidth="2.4"><path d="M12 19V5M5 12l7-7 7 7" /></S>;
 export const External = () => <S><path d="M14 4h6v6M20 4 10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></S>;
+
+export const ArrowRight = () => <S strokeWidth="2.2"><path d="M5 12h14M13 6l6 6-6 6" /></S>;
+export const ArrowLeft = () => <S strokeWidth="2.2"><path d="M19 12H5M11 6l-6 6 6 6" /></S>;

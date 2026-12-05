@@ -150,3 +150,5 @@ export const CERTS = [
   //   link: "",
   // },
 ];
+
+export const HOME_PROJECTS = 3;
