@@ -98,12 +98,14 @@ export const EDU = [
     when: "2022 – 2024",
     t: "Master of Computer Applications (MCA)",
     d: "Brainware University , Computational Science.",
+    cgpa: "9.27",
     icon: "cap",
   },
   {
     when: "2019 – 2022",
     t: "Bachelor of Computer Applications (BCA)",
     d: "Global Group of Instutions, Computer Application.",
+    cgpa: "9.13",
     icon: "cap",
   },
 ];
